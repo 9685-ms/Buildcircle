@@ -1,0 +1,31 @@
+PS C:\Users\LENOVO\Downloads\Design Build Circle Website> npm i
+npm warn deprecated recharts@2.15.2: 1.x and 2.x branches are no longer active. Bump to Recharts v3 to receive latest features and bugfixes. See https://github.com/recharts/recharts/wiki/3.0-migration-guide
+npm warn tar ENOENT: Cannot cd into 'C:/Users/LENOVO/Downloads/Design Build Circle Website/node_modules/lightningcss-win32-x64-msvc'
+npm warn tarball tarball data for lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.30.1.tgz (sha512-PVqXh48wh4T53F/1CCu8PIPCxLzWyCnn/9T5W1Jpmdy5h9Cwd+0YQS6/LwhHXSafuc61/xg9Lv5OrCby6a++jg==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.30.1.tgz (sha512-PVqXh48wh4T53F/1CCu8PIPCxLzWyCnn/9T5W1Jpmdy5h9Cwd+0YQS6/LwhHXSafuc61/xg9Lv5OrCby6a++jg==) seems to be corrupted. Trying again.
+npm warn tar ENOENT: Cannot cd into 'C:/Users/LENOVO/Downloads/Design Build Circle Website/node_modules/@tailwindcss/oxide-win32-x64-msvc'
+npm warn tarball tarball data for @tailwindcss/oxide-win32-x64-msvc@https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.1.12.tgz (sha512-NKIh5rzw6CpEodv/++r0hGLlfgT/gFN+5WNdZtvh6wpU2BpGNgdjvj6H2oFc8nCM839QM1YOhjpgbAONUb4IxA==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for @tailwindcss/oxide-win32-x64-msvc@https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.1.12.tgz (sha512-NKIh5rzw6CpEodv/++r0hGLlfgT/gFN+5WNdZtvh6wpU2BpGNgdjvj6H2oFc8nCM839QM1YOhjpgbAONUb4IxA==) seems to be corrupted. Trying again.
+npm warn tar ENOENT: Cannot cd into 'C:/Users/LENOVO/Downloads/Design Build Circle Website/node_modules/lodash'
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz (sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz (sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==) seems to be corrupted. Trying again.
+npm warn tar ENOENT: Cannot cd into 'C:/Users/LENOVO/Downloads/Design Build Circle Website/node_modules/motion-dom'
+npm warn tarball tarball data for motion-dom@https://registry.npmjs.org/motion-dom/-/motion-dom-12.40.0.tgz (sha512-HxU3ZaBwNPVQUBQf1xxgq+7JrPNZvjLVxgbpEZL7RrWJnsxOf0/OM+yrHG9ogLQ31Do/r57Oz2gQWPK+6q62mg==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for motion-dom@https://registry.npmjs.org/motion-dom/-/motion-dom-12.40.0.tgz (sha512-HxU3ZaBwNPVQUBQf1xxgq+7JrPNZvjLVxgbpEZL7RrWJnsxOf0/OM+yrHG9ogLQ31Do/r57Oz2gQWPK+6q62mg==) seems to be corrupted. Trying again.
+npm warn tar ENOENT: Cannot cd into 'C:/Users/LENOVO/Downloads/Design Build Circle Website/node_modules/rollup'
+npm warn tarball tarball data for rollup@https://registry.npmjs.org/rollup/-/rollup-4.60.4.tgz (sha512-WHeFSbZYsPu3+bLoNRUuAO+wavNlocOPf3wSHTP7hcFKVnJeWsYlCDbr3mTS14FCizf9ccIxXA8sGL8zKeQN3g==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for rollup@https://registry.npmjs.org/rollup/-/rollup-4.60.4.tgz (sha512-WHeFSbZYsPu3+bLoNRUuAO+wavNlocOPf3wSHTP7hcFKVnJeWsYlCDbr3mTS14FCizf9ccIxXA8sGL8zKeQN3g==) seems to be corrupted. Trying again.
+npm warn tar ENOENT: Cannot cd into 'C:/Users/LENOVO/Downloads/Design Build Circle Website/node_modules/@floating-ui/core'
+npm warn tarball tarball data for @floating-ui/core@https://registry.npmjs.org/@floating-ui/core/-/core-1.7.5.tgz (sha512-1Ih4WTWyw0+lKyFMcBHGbb5U5FtuHJuujoyyr5zTaWS5EYMeT6Jb2AuDeftsCsEuchO+mM2ij5+q9crhydzLhQ==) seems to be corrupted. Trying again.
+npm warn tar ENOENT: Cannot cd into 'C:/Users/LENOVO/Downloads/Design Build Circle Website/node_modules/@floating-ui/utils'
+npm warn tarball tarball data for @floating-ui/utils@https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.11.tgz (sha512-RiB/yIh78pcIxl6lLMG0CgBXAZ2Y0eVHqMPYugu+9U0AeT6YBeiJpf7lbdJNIugFP5SIjwNRgo4DhR1Qxi26Gg==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for @floating-ui/utils@https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.11.tgz (sha512-RiB/yIh78pcIxl6lLMG0CgBXAZ2Y0eVHqMPYugu+9U0AeT6YBeiJpf7lbdJNIugFP5SIjwNRgo4DhR1Qxi26Gg==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for @floating-ui/core@https://registry.npmjs.org/@floating-ui/core/-/core-1.7.5.tgz (sha512-1Ih4WTWyw0+lKyFMcBHGbb5U5FtuHJuujoyyr5zTaWS5EYMeT6Jb2AuDeftsCsEuchO+mM2ij5+q9crhydzLhQ==) seems to be corrupted. Trying again.
+npm error code ENOENT
+npm error syscall stat
+npm error path C:\Users\LENOVO\AppData\Local\npm-cache\_cacache\content-v2\sha512\58\77\8549b658b0fbb7f9b2e835152e00efb06af365a1c38f7f7c121d33fb85c14a56725e5ac6250836ebde64d2d781428b37fd71c2315c0f2c18bf3329e40dde
+npm error errno -4058
+npm error enoent ENOENT: no such file or directory, stat 'C:\Users\LENOVO\AppData\Local\npm-cache\_cacache\content-v2\sha512\58\77\8549b658b0fbb7f9b2e835152e00efb06af365a1c38f7f7c121d33fb85c14a56725e5ac6250836ebde64d2d781428b37fd71c2315c0f2c18bf3329e40dde'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: C:\Users\LENOVO\AppData\Local\npm-cache\_logs\2026-05-31T10_39_22_079Z-debug-0.log
